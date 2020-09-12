@@ -42,8 +42,27 @@ ComponentNameとソースHTMLファイル名は省略できません。
 - `<raw>`
 
 以上２つの特殊タグがあります。
-これは`<raw>ここにはSpaGoマークアップを直接書く</raw>`という用途です。親タグのマークアップに追記できます。
 
+`<import>`タグの用途
+
+Goコード生成の時、パッケージ参照をするimport構文にパッケージを追加します。
+
+```html
+<import>github.com/myname/myapp/components</import>
+<body>
+  <raw>spago.C(&components.Component{})</raw>
+</body>
+```
+
+これでcomponentsパッケージを参照した記述が書けるようになります。
+
+`<raw>`タグの用途
+
+- `<raw>spago.C(&components.Component{})</raw>`: 子コンポーネントを記述
+- `<raw>spago.T(fmt.Sprintf("%v", c.Value))</raw>`: テキストノードをGoの文字列関数で記述
+
+
+### その他
 
 と、値やテキストノードのかわりに`{{...}}`記述が使えます。
 - `@イベント名='{{c.メソッド名}}'`にてインベントハンドリングの追加。
