@@ -5,5 +5,5 @@ SpaGo is toolkit for Frontend Development.
 Contents:
 
 - [FAQ](FAQ)
-- [Getting-Started](Getting Started)
+- [Getting Started](Getting-Started)
 - [Markup](Markup)
