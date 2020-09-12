@@ -1,6 +1,6 @@
 - Q: なぜ Vecty とは別に作ったの？
 
-  A: GopherJS の開発が停滞しつつあること、Vecty は GopherJS と Go 両対応により複雑な実装になっている。また、GopherJSの開発は事実上停止状態。
+  A: GopherJS の開発が停滞しつつあること、Vecty は GopherJS と Go 両対応により複雑な実装になっている。
 
 - Q: Router はなぜハッシュベース？
 
