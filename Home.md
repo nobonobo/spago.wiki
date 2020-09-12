@@ -1,4 +1,9 @@
 Welcome to the spago wiki!
 
-- [Markup](Markup)
+SpaGo is toolkit for Frontend Development.
+
+Contents:
+
 - [FAQ](FAQ)
+- [Getting Started](Getting Started)
+- [Markup](Markup)
