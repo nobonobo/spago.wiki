@@ -1,6 +1,6 @@
-Welcome to the spago wiki!
+# Welcome to the spago wiki!
 
-SpaGo is toolkit for Frontend Development.
+**SpaGo** is toolkit for Frontend Development.
 
 Contents:
 
