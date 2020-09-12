@@ -71,9 +71,9 @@ Run deploy sub command.
 spago deploy dist
 ```
 
-You can see files that exported static files.
+You can see files that exported static files on `dist` folder.
 
-For example, if these files are provided by the AWS-S3 service, you can see your front-end application.
+For example, if these static files are provided by the AWS-S3 service, you can see your front-end application.
 
 ## That's All!
 
