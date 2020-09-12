@@ -1,4 +1,4 @@
 Welcome to the spago wiki!
 
-- `Functions`
-- `FAQ`
+- [Markup](Markup)
+- [FAQ](FAQ)
