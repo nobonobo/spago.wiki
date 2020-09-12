@@ -1,3 +1,10 @@
+## Step 0.
+
+Install spago command-line tool.
+```shell
+go get -u github.com/nobonobo/spago/cmd/spago
+```
+
 ## Step 1.
 
 Make Go Project.
